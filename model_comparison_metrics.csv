@@ -1,0 +1,9 @@
+Model,Split_Protocol,Accuracy (%),Weighted_Precision (%),Weighted_Recall (%),Weighted_F1 (%),Macro_F1 (%),Hazardous_Recall (%),Critical_Recall (%),Inference_Latency_ms,Model_Size_KB
+Random Forest (Stage 1 Base),80/20 Stratified,99.83,99.83,99.83,99.83,98.79,100.0,91.67,7.695,1742.55
+Random Forest (Stage 2 Extended),Session-Based Group Split,91.03,91.38,91.03,91.07,91.22,80.65,94.12,7.4906,1405.52
+Decision Tree,Session-Based Group Split,95.24,95.54,95.24,95.31,86.4,85.48,70.59,0.147,8.12
+k-Nearest Neighbors (k=5),Session-Based Group Split,81.32,81.23,81.32,79.74,75.31,37.1,88.24,4.6919,323.65
+Support Vector Machine (RBF),Session-Based Group Split,84.98,84.66,84.98,84.73,87.97,93.55,100.0,0.2782,146.91
+Logistic Regression,Session-Based Group Split,71.25,73.5,71.25,69.81,64.54,12.9,94.12,0.1289,2.85
+Gaussian Naive Bayes,Session-Based Group Split,75.64,70.93,75.64,72.55,52.41,0.0,94.12,0.2292,3.27
+Single-Sensor Threshold Baseline (MQ135),Session-Based Group Split,75.82,76.57,75.82,72.47,74.66,61.29,88.24,0.001,0.5
